@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #090909;
+  color: #f4f4f8;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 2.25rem 1.25rem;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #2a2a38;
+}
+
+.site-nav a.nav-btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #c45cff;
+  background-color: #101019;
+  color: #f4f4f8;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.site-nav a.nav-btn:hover {
+  background-color: rgba(196, 92, 255, 0.22);
+  transform: translateY(-1px);
+}
+
+.site-nav a.nav-btn.is-active {
+  background-color: #c45cff;
+  color: #090909;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: #c45cff;
+  font-size: 2.3rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid #2a2a38;
+}
+
+h2 {
+  color: #f4f4f8;
+  font-size: 1.25rem;
+  margin-top: 1.75rem;
+  margin-bottom: 0.65rem;
+  letter-spacing: 0.02em;
+}
+
+p {
+  color: #d8d8e6;
+  margin-bottom: 1rem;
+}
+
+ol {
+  background-color: #101019;
+  border: 1px solid #242436;
+  border-radius: 12px;
+  padding: 1rem 1.25rem 1rem 2.25rem;
+  margin-bottom: 1.5rem;
+}
+
+ol li {
+  padding: 0.35rem 0.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+ol li:hover {
+  background-color: rgba(196, 92, 255, 0.16);
+  color: #e9c2ff;
+}
+
+ol li.active {
+  background-color: #c45cff;
+  color: #090909;
+  font-weight: 600;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #101019;
+  border: 1px solid #2a2a38;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+th,
+td {
+  border: 1px solid #2a2a38;
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+thead th {
+  background-color: #191426;
+  color: #c45cff;
+  font-weight: 600;
+}
+
+tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+  background-color: rgba(196, 92, 255, 0.12);
+}
+
+tbody tr.highlighted {
+  background-color: rgba(196, 92, 255, 0.26);
+}
+
+.profile-status {
+  margin-top: 1rem;
+  font-size: 0.92rem;
+  color: #c45cff;
+}
+
+@media (max-width: 540px) {
+  h1 {
+    font-size: 1.85rem;
+  }
+
+  th,
+  td {
+    padding: 0.6rem 0.75rem;
+    font-size: 0.92rem;
+  }
+}
